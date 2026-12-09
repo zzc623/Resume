@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zzc623.github.io/Resume/sitemap.xml
