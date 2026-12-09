@@ -40,7 +40,12 @@
     ]
   }
   </script>
-<link href="portfolio.css" rel="stylesheet"/><link href="paper-cards.css" rel="stylesheet"/><link href="academic.css" rel="stylesheet"/><script defer="" src="series.js"></script></head>
+<link href="portfolio.css" rel="stylesheet"/><link href="paper-cards.css" rel="stylesheet"/><link href="academic.css" rel="stylesheet"/><script defer="" src="series.js"></script><style>
+/* Keep the bilingual name compact, even with a cached base stylesheet. */
+.hero h1.profile-name {font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.12;letter-spacing:-.025em;margin:0 0 1.25rem}
+.profile-name .name-en {white-space:nowrap}
+.hero h1.profile-name .name-zh {display:inline-block;vertical-align:top;margin:.25rem 0 0;font:500 clamp(1.25rem,2.1vw,1.625rem)/1.25 "Songti SC",SimSun,serif;letter-spacing:.06em;white-space:nowrap;color:var(--blue)}
+</style></head>
 <body><a class="skip" href="#top">Skip to content</a>
 <header class="site-header">
 <a aria-label="Zhicheng Zhang home" class="brand" href="#top">ZZ<span>.</span></a>
@@ -51,7 +56,7 @@
 <section class="hero section-shell">
 <div class="hero-copy">
 <p class="eyebrow">Chief Scientist / JancsiTech / Shenzhen, China</p>
-<h1>Zhicheng Zhang <span lang="zh-CN">张志诚</span></h1>
+<h1 class="profile-name"><span class="name-en">Zhicheng Zhang</span><br/><span class="name-zh" lang="zh-CN">张志诚</span></h1>
 <p class="hero-lede">I develop methods to reconstruct and enhance CT and MRI images. I also study how imaging and pathology data can support diagnosis and help predict patient outcomes.</p>
 <div class="hero-actions">
 <a class="button button-dark" href="#research">Explore research series <span aria-hidden="true">→</span></a>
